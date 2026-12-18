@@ -1,6 +1,8 @@
 # Rob Tomlin's homepage
 
-A Jekyll site using the GitHub Pages Minimal theme. The Pages workflow builds
+A Jekyll site using the GitHub Pages Hacker theme. The `home` layout uses
+Hacker's styles without adding a theme header to `index.md`.
+The Pages workflow builds
 and publishes the site on pushes to `main`. Set **Settings → Pages → Build and
 deployment → Source** to **GitHub Actions** to use this workflow instead of
 the built-in branch build.
