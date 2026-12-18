@@ -1,7 +1,9 @@
 # Rob Tomlin's homepage
 
-A Jekyll site using the GitHub Pages Minimal theme. GitHub Pages builds and
-publishes the site from this repository.
+A Jekyll site using the GitHub Pages Minimal theme. The Pages workflow builds
+and publishes the site on pushes to `main`. Set **Settings → Pages → Build and
+deployment → Source** to **GitHub Actions** to use this workflow instead of
+the built-in branch build.
 
 ## Run locally
 
